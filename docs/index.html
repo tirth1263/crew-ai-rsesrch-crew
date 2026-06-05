@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CrewAI Research Crew</title>
+    <meta
+      name="description"
+      content="A CrewAI and Nebius AI research crew for discovering and analyzing emerging technology trends."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="CrewAI Research Crew home">
+        <span class="brand-mark">CR</span>
+        <span>CrewAI Research Crew</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#features">Features</a>
+        <a href="#workflow">Workflow</a>
+        <a href="#install">Install</a>
+        <a class="repo-link" href="https://github.com/tirth1263/crew-ai-rsesrch-crew">GitHub</a>
+      </nav>
+      <button class="menu-button" aria-label="Open navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <img
+          class="hero-image"
+          src="assets/research-crew-dashboard.png"
+          alt="AI research dashboard mockup"
+        />
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow">CrewAI plus Nebius AI</p>
+          <h1>CrewAI Research Crew</h1>
+          <p class="hero-copy">
+            A focused multi-agent starter that turns emerging technology topics into structured
+            research briefs using Meta-Llama-3.1-70B-Instruct.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-action" href="https://github.com/tirth1263/crew-ai-rsesrch-crew">
+              View repository
+            </a>
+            <a class="secondary-action" href="#install">Start setup</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="stats-band" aria-label="Project highlights">
+        <div>
+          <strong>2</strong>
+          <span>Specialized agents</span>
+        </div>
+        <div>
+          <strong>5-7</strong>
+          <span>Trends per run</span>
+        </div>
+        <div>
+          <strong>1</strong>
+          <span>Markdown report</span>
+        </div>
+      </section>
+
+      <section id="features" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Research pipeline</p>
+          <h2>Built for clear technology scouting</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="feature-number">01</span>
+            <h3>Specialized research</h3>
+            <p>
+              A dedicated researcher agent identifies emerging technologies, adoption signals,
+              likely applications, and uncertainty.
+            </p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-number">02</span>
+            <h3>Strategic analysis</h3>
+            <p>
+              An analyst agent converts findings into a ranked report with timeline, risks, and
+              recommendations.
+            </p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-number">03</span>
+            <h3>Nebius-powered model</h3>
+            <p>
+              The default setup uses Nebius AI with Meta-Llama-3.1-70B-Instruct through a clean
+              environment-based configuration.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="workflow" class="workflow">
+        <div class="section-heading">
+          <p class="eyebrow">Sequential CrewAI flow</p>
+          <h2>From broad question to usable brief</h2>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item">
+            <span>Discover</span>
+            <p>Find promising technologies and explain why they are becoming relevant now.</p>
+          </div>
+          <div class="timeline-item">
+            <span>Evaluate</span>
+            <p>Compare opportunity, technical readiness, adoption friction, and downside risk.</p>
+          </div>
+          <div class="timeline-item">
+            <span>Report</span>
+            <p>Produce a Markdown brief with executive summary, rankings, and recommendations.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="install" class="section install-section">
+        <div class="section-heading">
+          <p class="eyebrow">Quickstart</p>
+          <h2>Run the research crew</h2>
+        </div>
+        <div class="code-panel">
+          <pre><code>git clone https://github.com/tirth1263/crew-ai-rsesrch-crew.git
+cd crew-ai-rsesrch-crew
+python -m venv .venv
+pip install -r requirements.txt
+copy .env.example .env
+python main.py --topic "the next big trend in AI agents"</code></pre>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>CrewAI Research Crew</span>
+      <a href="https://github.com/tirth1263/crew-ai-rsesrch-crew">github.com/tirth1263</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

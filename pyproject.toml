@@ -1,0 +1,30 @@
+[project]
+name = "crew-ai-rsesrch-crew"
+version = "0.1.0"
+description = "A CrewAI research crew powered by Nebius AI for emerging technology analysis."
+readme = "README.md"
+requires-python = ">=3.10,<3.14"
+dependencies = [
+  "crewai[litellm]>=0.100.0",
+  "python-dotenv>=1.0.1",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0",
+  "ruff>=0.6.0",
+]
+
+[project.scripts]
+research-crew = "research_crew.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/research_crew"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
